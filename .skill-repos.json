@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "该技能可为各大数仓方言（Snowflake、BigQuery、Databricks、PostgreSQL 等）生成正确且高效的 SQL。它帮助你编写分析查询、转换方言特有语法，并运用 CTE、窗口函数和聚合最佳实践优化慢查询，从而降低开销与运行时间。"
+}
